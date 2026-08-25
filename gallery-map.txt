@@ -1,0 +1,35 @@
+01 solar Off-grid Battery Bank
+02 solar Hybrid Inverter Setup
+03 solar Deye Inverter & Battery
+04 residential Interior Lighting Fit-out
+05 residential Chandelier Installation
+06 residential LED Cove Lighting
+07 residential Outdoor Wall Lighting
+08 industrial Switchgear Cabinet
+09 solar Rooftop Panel Array
+10 residential Pendant Light Fit
+11 residential Cage Light Fixture
+12 residential New Build Wiring
+13 residential Designer LED Ceiling
+14 industrial Cable Tray & Switchgear
+15 residential DB Board Upgrade
+16 residential Recessed Cove Lighting
+17 industrial Industrial Control Panel
+18 residential Ceiling Fixture Rough-in
+19 security CCTV Monitor Setup
+20 security NVR & CCTV Install
+21 industrial Industrial Contactors
+22 security Multi-Camera CCTV Wall
+23 solar Battery Bank Commissioning
+24 solar Inverter Close Wiring
+25 security CCTV Control Station
+26 solar Lithium Battery Stack
+27 solar Kitchen Inverter Install
+28 solar Solar Inverter Commissioning
+29 solar Battery Bank Array
+30 residential Suburban Rewire Project
+31 industrial 3-Phase DB Board
+32 residential Home Electrical Upgrade
+33 industrial Industrial DB Panel
+34 security Perimeter Security Lighting
+35 security Gate Floodlight Install

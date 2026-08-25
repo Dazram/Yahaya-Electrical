@@ -1,0 +1,406 @@
+/* ==========================================================================
+   YAHAYA ELECTRICAL — Design tokens
+   Display: Space Grotesk (technical/geometric — headlines, stats)
+   Body:    Inter (clean, highly legible)
+   Utility: JetBrains Mono (spec badges, labels — single-line-diagram feel)
+   Signature: amber "circuit trace" line with a traveling current pulse,
+   used as a connective thread between sections instead of a generic divider.
+   ========================================================================== */
+
+:root {
+  --navy: #0A192F;
+  --navy-soft: #112A4A;
+  --navy-line: rgba(255, 255, 255, 0.08);
+  --amber: #FFB800;
+  --amber-dim: #C98F00;
+  --white: #FFFFFF;
+  --slate: #64748B;
+  --slate-dark: #3E4C5E;
+  --off-white: #F7F8FA;
+
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--navy);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+.font-mono { font-family: var(--font-mono); }
+
+::selection { background: var(--amber); color: var(--navy); }
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Eyebrow / spec-badge labels — single-line-diagram inspired micro-type   */
+/* ---------------------------------------------------------------------- */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--amber-dim);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+.eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: var(--amber);
+  display: inline-block;
+}
+
+.spec-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(10, 25, 47, 0.85);
+  color: var(--amber);
+  border: 1px solid rgba(255, 184, 0, 0.4);
+  padding: 0.3rem 0.6rem;
+  border-radius: 2px;
+  backdrop-filter: blur(2px);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Circuit trace — the page's signature connective element                */
+/* A thin amber line with a pulsing "current" dot, echoing a single-line  */
+/* electrical diagram. Used at transitions between major sections.       */
+/* ---------------------------------------------------------------------- */
+.circuit-trace {
+  position: relative;
+  height: 48px;
+  width: 100%;
+  overflow: hidden;
+}
+.circuit-trace svg { width: 100%; height: 100%; display: block; }
+.circuit-trace .trace-line {
+  fill: none;
+  stroke: rgba(255, 184, 0, 0.35);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 6;
+}
+.circuit-trace .trace-node {
+  fill: var(--navy);
+  stroke: var(--amber);
+  stroke-width: 1.5;
+}
+.circuit-trace .trace-pulse {
+  fill: var(--amber);
+  filter: drop-shadow(0 0 4px rgba(255, 184, 0, 0.9));
+  offset-path: path('M0,24 L1440,24');
+  animation: travel 5s linear infinite;
+}
+@keyframes travel {
+  0%   { offset-distance: 0%; opacity: 0; }
+  5%   { opacity: 1; }
+  95%  { opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trace-pulse { animation: none; opacity: 0; }
+}
+
+/* ---------------------------------------------------------------------- */
+/* Blueprint grid — subtle schematic backdrop for dark sections           */
+/* ---------------------------------------------------------------------- */
+.blueprint-grid {
+  background-image:
+    linear-gradient(rgba(255, 184, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 184, 0, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Hero                                                                    */
+/* ---------------------------------------------------------------------- */
+.hero-section {
+  background:
+    linear-gradient(115deg, rgba(10,25,47,0.97) 0%, rgba(10,25,47,0.88) 45%, rgba(10,25,47,0.72) 100%),
+    url('Images/hero.png');
+  background-size: cover;
+  background-position: center 30%;
+}
+
+.pulse-dot {
+  position: relative;
+}
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 999px;
+  border: 1px solid var(--amber);
+  animation: ring 2.2s ease-out infinite;
+}
+@keyframes ring {
+  0%   { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+/* ---------------------------------------------------------------------- */
+/* Nav                                                                     */
+/* ---------------------------------------------------------------------- */
+.nav-link {
+  position: relative;
+  color: rgba(255,255,255,0.82);
+  font-weight: 500;
+  font-size: 0.92rem;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -6px;
+  width: 0; height: 2px;
+  background: var(--amber);
+  transition: width 0.25s ease;
+}
+.nav-link:hover { color: var(--white); }
+.nav-link:hover::after { width: 100%; }
+
+/* ---------------------------------------------------------------------- */
+/* Service cards                                                          */
+/* ---------------------------------------------------------------------- */
+.service-card {
+  background: var(--navy);
+  border: 1px solid var(--navy-line);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+  position: relative;
+  overflow: hidden;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 3px;
+  background: linear-gradient(90deg, transparent, var(--amber), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 184, 0, 0.45);
+  box-shadow: 0 20px 40px -20px rgba(0,0,0,0.5);
+}
+.service-card:hover::before { transform: translateX(0); }
+
+.service-icon {
+  width: 56px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255, 184, 0, 0.1);
+  border: 1px solid rgba(255, 184, 0, 0.3);
+  border-radius: 4px;
+  color: var(--amber);
+  font-size: 1.4rem;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Buttons                                                                 */
+/* ---------------------------------------------------------------------- */
+.btn-amber {
+  background: var(--amber);
+  color: var(--navy);
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.btn-amber:hover { background: #ffc933; transform: translateY(-2px); }
+
+.btn-outline-light {
+  border: 1.5px solid rgba(255,255,255,0.35);
+  color: var(--white);
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+.btn-outline-light:hover {
+  border-color: var(--amber);
+  background: rgba(255,255,255,0.06);
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Checkbox tiles — multi-service lead form                               */
+/* ---------------------------------------------------------------------- */
+.service-check {
+  display: block;
+  cursor: pointer;
+  position: relative;
+}
+.service-check input { position: absolute; opacity: 0; }
+.service-check .tile {
+  border: 1.5px solid rgba(100, 116, 139, 0.35);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+  background: var(--white);
+}
+.service-check .box {
+  width: 18px; height: 18px;
+  border: 1.5px solid var(--slate);
+  border-radius: 4px;
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s ease;
+}
+.service-check .box svg {
+  width: 11px; height: 11px;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.15s ease;
+}
+.service-check input:checked + .tile {
+  border-color: var(--amber);
+  background: rgba(255, 184, 0, 0.06);
+}
+.service-check input:checked + .tile .box {
+  background: var(--amber);
+  border-color: var(--amber);
+}
+.service-check input:checked + .tile .box svg { opacity: 1; transform: scale(1); }
+.service-check input:focus-visible + .tile { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+/* ---------------------------------------------------------------------- */
+/* Gallery                                                                 */
+/* ---------------------------------------------------------------------- */
+.filter-btn {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 999px;
+  color: var(--slate-dark);
+  transition: all 0.2s ease;
+  background: var(--white);
+}
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--amber);
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: pointer;
+  background: var(--navy);
+}
+.gallery-item img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  aspect-ratio: 4 / 5;
+  transition: transform 0.5s ease;
+  display: block;
+}
+.gallery-item:hover img { transform: scale(1.08); }
+.gallery-item .overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(10,25,47,0.92) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0.85rem;
+}
+.gallery-item:hover .overlay { opacity: 1; }
+.gallery-item.hide { display: none; }
+
+/* ---------------------------------------------------------------------- */
+/* Trust strip                                                            */
+/* ---------------------------------------------------------------------- */
+.trust-item {
+  border-left: 2px solid rgba(255, 184, 0, 0.4);
+  padding-left: 1rem;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Testimonial cards                                                      */
+/* ---------------------------------------------------------------------- */
+.testimonial-card {
+  background: var(--off-white);
+  border: 1px solid rgba(100,116,139,0.15);
+  border-top: 3px solid var(--amber);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Modal / lightbox                                                       */
+/* ---------------------------------------------------------------------- */
+.lightbox {
+  position: fixed; inset: 0;
+  background: rgba(10, 25, 47, 0.95);
+  display: none;
+  align-items: center; justify-content: center;
+  z-index: 200;
+  padding: 2rem;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 90vw; max-height: 85vh; border-radius: 6px; }
+
+/* ---------------------------------------------------------------------- */
+/* Mobile nav drawer                                                      */
+/* ---------------------------------------------------------------------- */
+.mobile-nav {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.mobile-nav.open { max-height: 480px; }
+
+/* ---------------------------------------------------------------------- */
+/* Floating action buttons                                                */
+/* ---------------------------------------------------------------------- */
+.fab {
+  width: 52px; height: 52px;
+  border-radius: 999px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--white);
+  font-size: 1.25rem;
+  box-shadow: 0 8px 24px -8px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease;
+}
+.fab:hover { transform: scale(1.08); }
+
+/* ---------------------------------------------------------------------- */
+/* Reveal-on-scroll                                                       */
+/* ---------------------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .service-card, .gallery-item img, .btn-amber, .btn-outline-light, .fab { transition: none; }
+}
+
+/* Scrollbar accent (webkit) */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--off-white); }
+::-webkit-scrollbar-thumb { background: var(--slate); border-radius: 6px; }

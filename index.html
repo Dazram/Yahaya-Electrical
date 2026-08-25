@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yahaya Electrical — Solar, Industrial & Residential Electrical Contractors</title>
+<meta name="description" content="Yahaya Electrical: certified electricians for solar installation, residential & industrial wiring, lighting, repairs, and CCTV/alarm systems. 24/7 emergency callouts, Harare.">
+<link rel="shortcut icon" href="Images/icon.png" type="image/x-icon">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: '#0A192F',
+          'navy-soft': '#112A4A',
+          amber: '#FFB800',
+          'amber-dim': '#C98F00',
+          slate: '#64748B',
+        },
+        fontFamily: {
+          display: ['Space Grotesk', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          mono: ['JetBrains Mono', 'monospace'],
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-body">
+
+<!-- ======================= NAV ======================= -->
+<header class="fixed top-0 inset-x-0 z-50 bg-navy/95 backdrop-blur border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between h-[72px]">
+    <a href="#home" class="flex items-center gap-3 shrink-0">
+      <img src="Images/logo.png" alt="Yahaya Electrical logo" class="h-10 w-10 object-contain">
+      <span class="font-display font-bold text-white text-lg tracking-tight leading-none">
+        YAHAYA <span class="text-amber">ELECTRICAL</span>
+      </span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#quote" class="nav-link">Get a Quote</a>
+      <a href="#gallery" class="nav-link">Our Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#testimonials" class="nav-link">Reviews</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-4">
+      <a href="tel:+263785567681" class="text-white text-sm font-semibold flex items-center gap-2">
+        <i class="fas fa-phone-volume text-amber"></i> +263 785 567 681
+      </a>
+      <a href="#quote" class="btn-amber px-5 py-2.5 rounded text-sm">Free Quote</a>
+    </div>
+
+    <button id="navToggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden text-white text-2xl">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <div id="mobileNav" class="mobile-nav lg:hidden bg-navy border-t border-white/10">
+    <div class="px-5 py-4 flex flex-col gap-4">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#quote" class="nav-link">Get a Quote</a>
+      <a href="#gallery" class="nav-link">Our Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#testimonials" class="nav-link">Reviews</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="tel:+263785567681" class="text-amber font-semibold pt-2 border-t border-white/10 mt-1">
+        <i class="fas fa-phone-volume mr-2"></i>+263 785 567 681
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section id="home" class="hero-section blueprint-grid relative pt-[72px] min-h-[92vh] flex items-center">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-16 w-full">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <p class="eyebrow mb-5">Certified Electrical &amp; Solar Contractors — Harare</p>
+        <h1 class="font-display font-bold text-white text-[2.4rem] sm:text-5xl lg:text-[3.4rem] leading-[1.08] mb-6">
+          Power, Light &amp; Security —<br class="hidden sm:block">
+          <span class="text-amber">Engineered to Last.</span>
+        </h1>
+        <p class="text-white/75 text-lg max-w-xl mb-8 leading-relaxed">
+          From off-grid solar and 3-phase industrial installations to residential rewiring
+          and 4K CCTV, Yahaya Electrical delivers safe, code-compliant work backed by a
+          workmanship guarantee and 24/7 emergency response.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mb-10">
+          <a href="#contact" class="btn-amber px-6 py-3.5 rounded flex items-center gap-2">
+            <i class="fas fa-bolt"></i> Request Emergency Repair
+          </a>
+          <a href="#quote" class="btn-outline-light px-6 py-3.5 rounded flex items-center gap-2">
+            <i class="fas fa-solar-panel text-amber"></i> Get a Free Solar Quote
+          </a>
+        </div>
+
+        <!-- Quick service summary -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-3">
+          <div class="flex items-center gap-2 text-white/80 text-sm"><i class="fas fa-solar-panel text-amber w-4"></i>Solar Systems</div>
+          <div class="flex items-center gap-2 text-white/80 text-sm"><i class="fas fa-house-chimney text-amber w-4"></i>Residential Wiring</div>
+          <div class="flex items-center gap-2 text-white/80 text-sm"><i class="fas fa-industry text-amber w-4"></i>Industrial Power</div>
+          <div class="flex items-center gap-2 text-white/80 text-sm"><i class="fas fa-lightbulb text-amber w-4"></i>Lighting Upgrades</div>
+          <div class="flex items-center gap-2 text-white/80 text-sm"><i class="fas fa-screwdriver-wrench text-amber w-4"></i>Repairs &amp; Maintenance</div>
+          <div class="flex items-center gap-2 text-white/80 text-sm"><i class="fas fa-video text-amber w-4"></i>CCTV &amp; Alarms</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 relative hidden lg:block">
+        <div class="relative rounded-lg overflow-hidden border border-white/10 shadow-2xl">
+          <img src="Images/hero.png" alt="Yahaya Electrical technician at work" class="w-full h-[480px] object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent"></div>
+        </div>
+        <div class="absolute -bottom-6 -left-8 bg-navy-soft border border-amber/30 rounded-lg px-5 py-4 shadow-xl flex items-center gap-3">
+          <span class="pulse-dot w-2.5 h-2.5 rounded-full bg-amber inline-block"></span>
+          <div class="leading-tight">
+            <p class="text-white font-display font-semibold text-sm">24/7 Emergency Line</p>
+            <p class="text-white/60 text-xs font-mono">Live dispatch — Harare &amp; surrounds</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Circuit trace divider -->
+<div class="circuit-trace bg-navy">
+  <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+    <path class="trace-line" d="M0,24 L1440,24"/>
+    <circle class="trace-node" cx="120" cy="24" r="4"/>
+    <circle class="trace-node" cx="480" cy="24" r="4"/>
+    <circle class="trace-node" cx="840" cy="24" r="4"/>
+    <circle class="trace-node" cx="1200" cy="24" r="4"/>
+    <circle class="trace-pulse" cx="0" cy="24" r="3.5"/>
+  </svg>
+</div>
+
+<!-- ======================= TRUST STRIP ======================= -->
+<section class="bg-navy py-12">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="trust-item">
+        <i class="fas fa-user-shield text-amber text-xl mb-2"></i>
+        <p class="text-white font-display font-semibold text-sm">Certified Electricians</p>
+        <p class="text-white/55 text-xs mt-1">Licensed &amp; safety-compliant technicians</p>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-clock text-amber text-xl mb-2"></i>
+        <p class="text-white font-display font-semibold text-sm">24/7 Emergency Repairs</p>
+        <p class="text-white/55 text-xs mt-1">Fast callout when the power won't wait</p>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-thumbs-up text-amber text-xl mb-2"></i>
+        <p class="text-white font-display font-semibold text-sm">Workmanship Guarantee</p>
+        <p class="text-white/55 text-xs mt-1">Every installation backed by our word</p>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-star text-amber text-xl mb-2"></i>
+        <p class="text-white font-display font-semibold text-sm">Trusted by Our Clients</p>
+        <p class="text-white/55 text-xs mt-1">Real feedback from completed projects</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= SERVICES ======================= -->
+<section id="services" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="max-w-2xl mb-14 reveal">
+      <p class="eyebrow mb-4">What We Do</p>
+      <h2 class="font-display font-bold text-navy text-3xl sm:text-4xl mb-4">Six Disciplines. One Contractor.</h2>
+      <p class="text-slate text-lg">
+        Yahaya Electrical merges solar, power, lighting, maintenance and security work under
+        one certified team — so every system on your property is installed, wired, and
+        documented to talk to each other.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1 Solar -->
+      <div class="service-card rounded-lg p-7 reveal">
+        <div class="service-icon mb-5"><i class="fas fa-solar-panel"></i></div>
+        <h3 class="font-display font-semibold text-white text-lg mb-2">Solar System Installation &amp; Upgrades</h3>
+        <p class="text-white/60 text-sm mb-5 leading-relaxed">Off-grid, hybrid and grid-tie solar systems engineered for reliable power.</p>
+        <ul class="space-y-2 text-white/75 text-sm">
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Off-grid &amp; hybrid design</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Battery banks (lithium &amp; gel)</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>MPPT &amp; hybrid inverters</li>
+        </ul>
+      </div>
+
+      <!-- 2 Residential -->
+      <div class="service-card rounded-lg p-7 reveal">
+        <div class="service-icon mb-5"><i class="fas fa-house-chimney"></i></div>
+        <h3 class="font-display font-semibold text-white text-lg mb-2">Residential Wiring &amp; Electrical Services</h3>
+        <p class="text-white/60 text-sm mb-5 leading-relaxed">Complete home electrical work, from new builds to full rewires.</p>
+        <ul class="space-y-2 text-white/75 text-sm">
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>New build wiring</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Full home rewires</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>DB panel &amp; socket upgrades</li>
+        </ul>
+      </div>
+
+      <!-- 3 Industrial -->
+      <div class="service-card rounded-lg p-7 reveal">
+        <div class="service-icon mb-5"><i class="fas fa-industry"></i></div>
+        <h3 class="font-display font-semibold text-white text-lg mb-2">Industrial Installations</h3>
+        <p class="text-white/60 text-sm mb-5 leading-relaxed">Heavy-duty power infrastructure for factories, plants and commercial sites.</p>
+        <ul class="space-y-2 text-white/75 text-sm">
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>3-phase power supply</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Heavy machinery wiring</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Industrial DBs &amp; cable trays</li>
+        </ul>
+      </div>
+
+      <!-- 4 Lighting -->
+      <div class="service-card rounded-lg p-7 reveal">
+        <div class="service-icon mb-5"><i class="fas fa-lightbulb"></i></div>
+        <h3 class="font-display font-semibold text-white text-lg mb-2">Lighting Installation &amp; Upgrades</h3>
+        <p class="text-white/60 text-sm mb-5 leading-relaxed">Interior, outdoor and security lighting designed for efficiency and mood.</p>
+        <ul class="space-y-2 text-white/75 text-sm">
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>LED conversions</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Interior &amp; outdoor lighting</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Security floodlights</li>
+        </ul>
+      </div>
+
+      <!-- 5 Repairs -->
+      <div class="service-card rounded-lg p-7 reveal">
+        <div class="service-icon mb-5"><i class="fas fa-screwdriver-wrench"></i></div>
+        <h3 class="font-display font-semibold text-white text-lg mb-2">Electrical Repairs &amp; Maintenance</h3>
+        <p class="text-white/60 text-sm mb-5 leading-relaxed">Fast, safe fault-finding and repair — including after-hours emergencies.</p>
+        <ul class="space-y-2 text-white/75 text-sm">
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Fault finding &amp; diagnostics</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Breaker replacement</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Emergency callouts</li>
+        </ul>
+      </div>
+
+      <!-- 6 CCTV -->
+      <div class="service-card rounded-lg p-7 reveal">
+        <div class="service-icon mb-5"><i class="fas fa-video"></i></div>
+        <h3 class="font-display font-semibold text-white text-lg mb-2">CCTV &amp; Alarm Installations</h3>
+        <p class="text-white/60 text-sm mb-5 leading-relaxed">4K surveillance and smart alarm systems with remote monitoring.</p>
+        <ul class="space-y-2 text-white/75 text-sm">
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>4K IP cameras &amp; NVR</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Remote viewing setup</li>
+          <li class="flex items-start gap-2"><i class="fas fa-check text-amber mt-1 text-xs"></i>Smart alarms &amp; perimeter beams</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================= MULTI-SERVICE LEAD FORM ======================= -->
+<section id="quote" class="bg-off-white py-24" style="background:#F7F8FA;">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid lg:grid-cols-12 gap-12">
+
+      <div class="lg:col-span-5 reveal">
+        <p class="eyebrow mb-4">Free, No-Obligation Quote</p>
+        <h2 class="font-display font-bold text-navy text-3xl sm:text-4xl mb-5 leading-tight">
+          Tell Us What You Need. We'll Quote It.
+        </h2>
+        <p class="text-slate text-base leading-relaxed mb-8">
+          Select every service you're interested in — bundling a solar upgrade with a
+          CCTV install, for instance — and our team will get back to you with a tailored
+          quote, usually within 24 hours.
+        </p>
+        <div class="space-y-5">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded bg-navy flex items-center justify-center shrink-0"><i class="fas fa-phone text-amber"></i></div>
+            <div>
+              <p class="font-semibold text-navy text-sm">Call or WhatsApp</p>
+              <p class="text-slate text-sm">+263 785 567 681</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded bg-navy flex items-center justify-center shrink-0"><i class="fas fa-envelope text-amber"></i></div>
+            <div>
+              <p class="font-semibold text-navy text-sm">Email</p>
+              <p class="text-slate text-sm">yahayainvestments@gmail.com</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded bg-navy flex items-center justify-center shrink-0"><i class="fas fa-bolt text-amber"></i></div>
+            <div>
+              <p class="font-semibold text-navy text-sm">Emergency?</p>
+              <p class="text-slate text-sm">Skip the form — call our 24/7 line directly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 reveal">
+        <form id="quoteForm" class="bg-white rounded-lg shadow-xl p-6 sm:p-9 border border-slate-100">
+
+          <p class="font-mono text-xs tracking-widest uppercase text-amber-dim mb-4" style="color:#C98F00;">Step 1 — Services Required</p>
+          <div class="grid sm:grid-cols-2 gap-3 mb-8">
+            <label class="service-check">
+              <input type="checkbox" name="service" value="Solar Installation">
+              <span class="tile">
+                <span class="box"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="text-sm text-navy font-medium">Solar Installation</span>
+              </span>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" name="service" value="Residential Wiring">
+              <span class="tile">
+                <span class="box"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="text-sm text-navy font-medium">Residential Wiring</span>
+              </span>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" name="service" value="Industrial Installation">
+              <span class="tile">
+                <span class="box"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="text-sm text-navy font-medium">Industrial Installation</span>
+              </span>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" name="service" value="Lighting Upgrade">
+              <span class="tile">
+                <span class="box"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="text-sm text-navy font-medium">Lighting Upgrade</span>
+              </span>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" name="service" value="Repairs & Maintenance">
+              <span class="tile">
+                <span class="box"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="text-sm text-navy font-medium">Repairs &amp; Maintenance</span>
+              </span>
+            </label>
+            <label class="service-check">
+              <input type="checkbox" name="service" value="CCTV / Alarms">
+              <span class="tile">
+                <span class="box"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="#0A192F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="text-sm text-navy font-medium">CCTV / Alarms</span>
+              </span>
+            </label>
+          </div>
+
+          <p class="font-mono text-xs tracking-widest uppercase mb-4" style="color:#C98F00;">Step 2 — Your Details</p>
+          <div class="grid sm:grid-cols-2 gap-4 mb-4">
+            <input type="text" required placeholder="Full Name" class="border border-slate-300 rounded px-4 py-3 text-sm focus:outline-none focus:border-amber" style="border-color:#CBD5E1;">
+            <input type="tel" required placeholder="Phone Number" class="border rounded px-4 py-3 text-sm focus:outline-none focus:border-amber" style="border-color:#CBD5E1;">
+          </div>
+          <input type="email" placeholder="Email (optional)" class="w-full border rounded px-4 py-3 text-sm mb-4 focus:outline-none focus:border-amber" style="border-color:#CBD5E1;">
+          <input type="text" placeholder="Property / Site Address" class="w-full border rounded px-4 py-3 text-sm mb-4 focus:outline-none focus:border-amber" style="border-color:#CBD5E1;">
+          <textarea rows="4" placeholder="Tell us more about the job (e.g. property size, current setup, urgency)..." class="w-full border rounded px-4 py-3 text-sm mb-6 focus:outline-none focus:border-amber" style="border-color:#CBD5E1;"></textarea>
+
+          <button type="submit" class="btn-amber w-full py-3.5 rounded flex items-center justify-center gap-2">
+            <i class="fas fa-paper-plane"></i> Request My Free Quote
+          </button>
+          <p id="formNote" class="text-xs text-slate text-center mt-3">We typically respond within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Circuit trace divider -->
+<div class="circuit-trace bg-navy">
+  <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+    <path class="trace-line" d="M0,24 L1440,24"/>
+    <circle class="trace-node" cx="200" cy="24" r="4"/>
+    <circle class="trace-node" cx="620" cy="24" r="4"/>
+    <circle class="trace-node" cx="1040" cy="24" r="4"/>
+    <circle class="trace-pulse" cx="0" cy="24" r="3.5"/>
+  </svg>
+</div>
+
+<!-- ======================= GALLERY ======================= -->
+<section id="gallery" class="bg-navy py-24">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10 reveal">
+      <div class="max-w-xl">
+        <p class="eyebrow mb-4">Completed Work</p>
+        <h2 class="font-display font-bold text-white text-3xl sm:text-4xl mb-3">Project Media Gallery</h2>
+        <p class="text-white/60">Real installs from the field — filter by category to see solar, industrial, residential and security work.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-3 mb-10 reveal">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="solar">Solar</button>
+      <button class="filter-btn" data-filter="industrial">Industrial</button>
+      <button class="filter-btn" data-filter="residential">Residential</button>
+      <button class="filter-btn" data-filter="security">Security</button>
+    </div>
+
+    <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+      <!-- Gallery items injected via data attributes below -->
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="absolute top-6 right-7 text-white text-3xl leading-none" aria-label="Close">&times;</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- ======================= ABOUT ======================= -->
+<section id="about" class="bg-white py-24">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid lg:grid-cols-2 gap-14 items-center">
+      <div class="reveal">
+        <div class="rounded-lg overflow-hidden border border-slate-100 shadow-xl">
+          <img src="Images/team.png" alt="Yahaya Electrical team on site" class="w-full h-[420px] object-cover">
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow mb-4">Why Yahaya Electrical</p>
+        <h2 class="font-display font-bold text-navy text-3xl sm:text-4xl mb-6">Every Job, Wired Right the First Time.</h2>
+        <p class="text-slate text-base leading-relaxed mb-8">
+          Yahaya Electrical is a Harare-based team of certified electricians covering the full
+          spectrum of electrical, solar, and security work — from a single faulty breaker to a
+          complete industrial power upgrade. We plan every job to code, use quality components,
+          and stand behind our workmanship after the van has left the site.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="flex items-start gap-3">
+            <i class="fas fa-user-shield text-amber text-xl mt-0.5"></i>
+            <div>
+              <p class="font-semibold text-navy text-sm">Certified Electricians</p>
+              <p class="text-slate text-xs mt-1">Trained, safety-conscious technicians on every job.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fas fa-clock text-amber text-xl mt-0.5"></i>
+            <div>
+              <p class="font-semibold text-navy text-sm">24/7 Emergency Repairs</p>
+              <p class="text-slate text-xs mt-1">Faults don't wait for business hours — neither do we.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fas fa-thumbs-up text-amber text-xl mt-0.5"></i>
+            <div>
+              <p class="font-semibold text-navy text-sm">Workmanship Guarantee</p>
+              <p class="text-slate text-xs mt-1">We stand behind every installation we complete.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fas fa-layer-group text-amber text-xl mt-0.5"></i>
+            <div>
+              <p class="font-semibold text-navy text-sm">One Team, Six Disciplines</p>
+              <p class="text-slate text-xs mt-1">Solar, power, lighting, repairs and security under one roof.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TESTIMONIALS ======================= -->
+<section id="testimonials" class="py-24" style="background:#F7F8FA;">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="max-w-xl mb-14 reveal">
+      <p class="eyebrow mb-4">Client Feedback</p>
+      <h2 class="font-display font-bold text-navy text-3xl sm:text-4xl">What Our Clients Say</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="testimonial-card rounded-lg p-7 reveal">
+        <div class="flex gap-1 text-amber mb-4">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-slate text-sm leading-relaxed mb-5">"I was hesitant about the upfront hassle, but the team handled everything—from the initial site survey and system design to permitting and utility interconnection. The system looks sleek on our roof and works flawlessly."</p>
+        <p class="font-display font-semibold text-navy text-sm">Mr Maxwell Chikwana</p>
+        <p class="text-slate text-xs">Solar Installation — Harare</p>
+      </div>
+      <div class="testimonial-card rounded-lg p-7 reveal">
+        <div class="flex gap-1 text-amber mb-4">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-slate text-sm leading-relaxed mb-5">"From custom busbar fabrication to main switchboard integration, their team demonstrated top-tier technical skill. When we needed emergency load testing before commissioning, they responded immediately and kept our project on schedule."</p>
+        <p class="font-display font-semibold text-navy text-sm">Eng Bright Chikore</p>
+        <p class="text-slate text-xs">Industrial Installation — Harare</p>
+      </div>
+      <div class="testimonial-card rounded-lg p-7 reveal">
+        <div class="flex gap-1 text-amber mb-4">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-slate text-sm leading-relaxed mb-5">"They upgraded our entire facility with a high-definition CCTV network, perfectly integrating modern IP cameras with our existing NVR infrastructure. The system design left zero blind spots across our perimeter, and the remote mobile monitoring setup gives us complete peace of mind 24/7"</p>
+        <p class="font-display font-semibold text-navy text-sm"> Loss Control Manager Chipo Kandiga</p>
+        <p class="text-slate text-xs">CCTV Installation — Harare</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Circuit trace divider -->
+<div class="circuit-trace bg-navy">
+  <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+    <path class="trace-line" d="M0,24 L1440,24"/>
+    <circle class="trace-node" cx="300" cy="24" r="4"/>
+    <circle class="trace-node" cx="720" cy="24" r="4"/>
+    <circle class="trace-node" cx="1140" cy="24" r="4"/>
+    <circle class="trace-pulse" cx="0" cy="24" r="3.5"/>
+  </svg>
+</div>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" class="bg-navy py-24">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="max-w-xl mb-14 reveal">
+      <p class="eyebrow mb-4">Get In Touch</p>
+      <h2 class="font-display font-bold text-white text-3xl sm:text-4xl">Let's Talk About Your Project</h2>
+    </div>
+
+    <div class="grid lg:grid-cols-3 gap-6 mb-14">
+      <a href="tel:+263785567681" class="bg-navy-soft border border-white/10 rounded-lg p-6 flex items-start gap-4 hover:border-amber/40 transition reveal">
+        <div class="w-11 h-11 rounded bg-amber/10 border border-amber/30 flex items-center justify-center shrink-0"><i class="fas fa-phone text-amber"></i></div>
+        <div>
+          <p class="text-white font-semibold text-sm mb-1">Phone</p>
+          <p class="text-white/60 text-sm">+263 785 567 681</p>
+        </div>
+      </a>
+      <a href="mailto:yahayainvestments@gmail.com" class="bg-navy-soft border border-white/10 rounded-lg p-6 flex items-start gap-4 hover:border-amber/40 transition reveal">
+        <div class="w-11 h-11 rounded bg-amber/10 border border-amber/30 flex items-center justify-center shrink-0"><i class="fas fa-envelope text-amber"></i></div>
+        <div>
+          <p class="text-white font-semibold text-sm mb-1">Email</p>
+          <p class="text-white/60 text-sm break-all">yahayainvestments@gmail.com</p>
+        </div>
+      </a>
+      <a href="https://wa.me/263734092532" target="_blank" rel="noopener" class="bg-navy-soft border border-white/10 rounded-lg p-6 flex items-start gap-4 hover:border-amber/40 transition reveal">
+        <div class="w-11 h-11 rounded bg-amber/10 border border-amber/30 flex items-center justify-center shrink-0"><i class="fab fa-whatsapp text-amber"></i></div>
+        <div>
+          <p class="text-white font-semibold text-sm mb-1">WhatsApp</p>
+          <p class="text-white/60 text-sm">+263 73 409 2532</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div class="bg-navy-soft border border-white/10 rounded-lg p-6 reveal">
+        <div class="flex items-start gap-4 mb-5">
+          <div class="w-11 h-11 rounded bg-amber/10 border border-amber/30 flex items-center justify-center shrink-0"><i class="fas fa-map-marker-alt text-amber"></i></div>
+          <div>
+            <p class="text-white font-semibold text-sm mb-1">Workshop Address</p>
+            <p class="text-white/60 text-sm">8533 1st Avenue, Glenorah C, Harare, Zimbabwe</p>
+          </div>
+        </div>
+        <div class="rounded-md overflow-hidden border border-white/10">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d7483.426199577649!2d30.97472033480951!3d-17.907984125258867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s8533%201st%20Avenue%20Glenorah%20C%20Harare!5e0!3m2!1sen!2szw!4v1776773367726!5m2!1sen!2szw"
+            width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Yahaya Electrical location map"></iframe>
+        </div>
+      </div>
+
+      <div class="bg-navy-soft border border-amber/30 rounded-lg p-7 flex flex-col justify-center reveal">
+        <i class="fas fa-bolt text-amber text-2xl mb-4"></i>
+        <h3 class="font-display font-semibold text-white text-xl mb-2">Power emergency right now?</h3>
+        <p class="text-white/60 text-sm mb-6">Skip the form. Call our 24/7 emergency line and we'll dispatch a technician.</p>
+        <a href="tel:+263785567681" class="btn-amber py-3 rounded text-center">
+          <i class="fas fa-phone-volume mr-2"></i>Call +263 785 567 681
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="bg-navy border-t border-white/10 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="grid md:grid-cols-4 gap-10 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="Images/logo.png" alt="Yahaya Electrical logo" class="h-9 w-9 object-contain">
+          <span class="font-display font-bold text-white text-base">YAHAYA <span class="text-amber">ELECTRICAL</span></span>
+        </div>
+        <p class="text-white/55 text-sm leading-relaxed mb-5">Certified electrical, solar and security contractors serving Harare and surrounding areas.</p>
+        <a href="https://wa.me/263734092532" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/10 hover:bg-amber hover:text-navy text-white transition">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+      <div>
+        <h4 class="font-display font-semibold text-white text-sm mb-4 tracking-wide">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm text-white/55">
+          <li><a href="#home" class="hover:text-amber transition">Home</a></li>
+          <li><a href="#services" class="hover:text-amber transition">Services</a></li>
+          <li><a href="#gallery" class="hover:text-amber transition">Our Work</a></li>
+          <li><a href="#about" class="hover:text-amber transition">About</a></li>
+          <li><a href="#contact" class="hover:text-amber transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display font-semibold text-white text-sm mb-4 tracking-wide">Services</h4>
+        <ul class="space-y-2.5 text-sm text-white/55">
+          <li>Solar Installation &amp; Upgrades</li>
+          <li>Residential Wiring</li>
+          <li>Industrial Installations</li>
+          <li>Lighting Installation</li>
+          <li>Repairs &amp; Maintenance</li>
+          <li>CCTV &amp; Alarm Systems</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display font-semibold text-white text-sm mb-4 tracking-wide">Contact Info</h4>
+        <ul class="space-y-3 text-sm text-white/55">
+          <li class="flex items-start gap-2"><i class="fas fa-phone text-amber mt-1 text-xs"></i>+263 785 567 681</li>
+          <li class="flex items-start gap-2"><i class="fas fa-envelope text-amber mt-1 text-xs"></i>yahayainvestments@gmail.com</li>
+          <li class="flex items-start gap-2"><i class="fas fa-map-marker-alt text-amber mt-1 text-xs"></i>8533 1st Avenue, Glenorah C, Harare</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p class="text-white/40 text-xs">&copy; 2026 Yahaya Electrical. All rights reserved.</p>
+      <p class="text-white/30 text-xs font-mono">Licensed &amp; Certified Electrical Contractor</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================= FLOATING ACTION BUTTONS ======================= -->
+<div class="fixed bottom-6 right-6 flex flex-col gap-3 z-40">
+  <a href="https://wa.me/263734092532" target="_blank" rel="noopener" class="fab" style="background:#25D366;" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a href="tel:+263785567681" class="fab" style="background:#FFB800;color:#0A192F;" title="Call Now"><i class="fas fa-phone"></i></a>
+  <a href="mailto:yahayainvestments@gmail.com" class="fab" style="background:#0A192F;" title="Email"><i class="fas fa-envelope"></i></a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
